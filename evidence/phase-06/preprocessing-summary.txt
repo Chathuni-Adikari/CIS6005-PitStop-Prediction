@@ -1,0 +1,30 @@
+Phase 06 - Data Preprocessing Summary
+
+Dataset split:
+- Training rows: 351,312
+- Validation rows: 87,828
+- Split ratio: 80% training and 20% validation
+- Stratified target distribution preserved
+
+Feature handling:
+- Dropped id column
+- Frequency encoded Driver
+- One-hot encoded Compound and Race
+- Applied 1st and 99th percentile clipping to major outlier features
+- Applied RobustScaler to numerical features
+
+Final outputs:
+- Training features: 351,312 rows and 43 columns
+- Validation features: 87,828 rows and 43 columns
+- Test features: 188,165 rows and 43 columns
+- Missing values: 0
+- Infinite values: 0
+- Saved reusable preprocessing objects
+
+Saved files:
+- X_train_processed.csv
+- X_valid_processed.csv
+- X_test_processed.csv
+- y_train.csv
+- y_valid.csv
+- preprocessing_objects.joblib

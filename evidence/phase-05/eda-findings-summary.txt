@@ -1,0 +1,24 @@
+Phase 05 - Exploratory Data Analysis Summary
+
+Target distribution:
+- Class 0: 80.10%
+- Class 1: 19.90%
+- Imbalance ratio: 4.03:1
+
+Important findings:
+- TyreLife and LapNumber have the strongest positive relationships with PitNextLap.
+- Cumulative_Degradation has the strongest negative relationship.
+- HARD tyres have the highest next-lap pit-stop rate.
+- Pit stops are more likely later in the race.
+- Race and Year strongly influence the target.
+- The 2023 season has an unusual target rate of 0.96%.
+- Driver is a high-cardinality feature with many rare values.
+- Several numerical columns contain extreme values.
+- The id column should be removed before modelling.
+
+Modelling implications:
+- Use ROC AUC, precision, recall, and F1-score.
+- Test class-weight handling.
+- Carefully encode categorical features.
+- Validate model performance separately by year.
+- Test robust handling of numerical outliers.

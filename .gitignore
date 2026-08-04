@@ -1,0 +1,73 @@
+# Python cache and environments
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+ENV/
+
+# Node.js and Next.js
+node_modules/
+.next/
+out/
+
+# Environment files
+.env
+.env.*
+!.env.example
+!backend/.env.example
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.user
+*.userossc
+
+# Logs
+*.log
+logs/
+
+# Model binaries and artifacts
+*.pkl
+*.joblib
+*.sav
+*.h5
+*.pt
+*.pth
+models/trained/*
+!models/trained/.gitkeep
+models/metadata/*.json
+models/metadata/*.yaml
+models/metadata/*.yml
+
+# Large datasets
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+data/external/*
+!data/external/.gitkeep
+data/sample/*
+!data/sample/.gitkeep
+
+# Kaggle credentials
+kaggle.json
+.kaggle/
+
+# OS-generated files
+.DS_Store
+Thumbs.db
+desktop.ini

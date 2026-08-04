@@ -1,0 +1,13 @@
+Dataset Understanding Summary
+
+Train shape: 439,140 rows and 16 columns
+Test shape: 188,165 rows and 15 columns
+Target: PitNextLap
+Problem type: Binary classification
+Missing values: 0
+Duplicate rows: 0
+Class 0: 80.10%
+Class 1: 19.90%
+Main categorical features: Driver, Compound, Race
+Important numerical features: TyreLife, LapNumber, Stint, RaceProgress, Cumulative_Degradation
+Key issue: Target class imbalance

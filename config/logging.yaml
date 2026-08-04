@@ -1,0 +1,20 @@
+version: 1
+disable_existing_loggers: false
+
+formatters:
+  standard:
+    format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: standard
+    level: INFO
+
+root:
+  level: INFO
+  handlers:
+    - console
+
+# TODO: Extend logging handlers and module-specific loggers when the project
+# workflow and runtime requirements are defined.

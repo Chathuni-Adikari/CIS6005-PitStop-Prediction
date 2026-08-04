@@ -1,0 +1,32 @@
+Phase 07 - Final Model Evaluation Summary
+
+Selected model:
+- XGBoost
+
+Overall validation performance:
+- ROC AUC: 0.9493
+- Accuracy: 0.8756
+- Precision: 0.6311
+- Recall: 0.9026
+- F1-score: 0.7428
+- Average Precision: 0.8131
+
+Confusion matrix:
+- True negatives: 61,130
+- False positives: 9,222
+- False negatives: 1,702
+- True positives: 15,774
+
+Key findings:
+- XGBoost achieved the best overall performance.
+- The model correctly identified approximately 90% of actual next-lap pit stops.
+- ROC AUC and Average Precision show strong ranking performance.
+- False positives remain the main limitation.
+- Performance remained strong across all years by ROC AUC.
+- The 2023 season had lower recall and F1-score because positive cases were extremely rare.
+
+Saved evidence:
+- final-xgboost-roc-curve.png
+- final-xgboost-precision-recall-curve.png
+- final-xgboost-confusion-matrix.png
+- final-xgboost-year-evaluation.csv

@@ -1,0 +1,32 @@
+project:
+  name: "CIS6005 Computational Intelligence Project"
+  status: "scaffolding"
+  competition_name: "TODO"
+
+data:
+  source: "TODO"
+  raw_dir: "data/raw"
+  interim_dir: "data/interim"
+  processed_dir: "data/processed"
+
+preprocessing:
+  enabled: false
+  notes: "TODO"
+
+model:
+  type: "TODO"
+  target_column: "TODO"
+
+training:
+  validation_strategy: "TODO"
+  random_state: 0
+
+evaluation:
+  primary_metric: "TODO"
+  notes: "Use actual measured results only."
+
+paths:
+  models_dir: "models/trained"
+  metadata_dir: "models/metadata"
+  submissions_dir: "submissions"
+  evidence_dir: "evidence"

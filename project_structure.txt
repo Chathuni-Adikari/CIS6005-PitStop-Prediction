@@ -1,0 +1,152 @@
+CIS6005-Computational-Intelligence/
+|-- backend/
+|   |-- app/
+|   |   |-- api/
+|   |   |   |-- __init__.py
+|   |   |   `-- routes.py
+|   |   |-- core/
+|   |   |   |-- __init__.py
+|   |   |   `-- config.py
+|   |   |-- schemas/
+|   |   |   |-- __init__.py
+|   |   |   `-- prediction.py
+|   |   |-- services/
+|   |   |   |-- __init__.py
+|   |   |   `-- prediction_service.py
+|   |   |-- utils/
+|   |   |   |-- __init__.py
+|   |   |   `-- helpers.py
+|   |   |-- __init__.py
+|   |   `-- main.py
+|   |-- tests/
+|   |   |-- __init__.py
+|   |   `-- test_health.py
+|   |-- .env.example
+|   |-- __init__.py
+|   |-- requirements-dev.txt
+|   `-- requirements.txt
+|-- config/
+|   |-- config.yaml
+|   `-- logging.yaml
+|-- data/
+|   |-- external/
+|   |   `-- .gitkeep
+|   |-- interim/
+|   |   `-- .gitkeep
+|   |-- processed/
+|   |   `-- .gitkeep
+|   |-- raw/
+|   |   `-- .gitkeep
+|   `-- sample/
+|       `-- .gitkeep
+|-- docs/
+|   |-- architecture/
+|   |   `-- .gitkeep
+|   |-- literature-review/
+|   |   `-- .gitkeep
+|   |-- references/
+|   |   `-- .gitkeep
+|   `-- report/
+|       `-- .gitkeep
+|-- evidence/
+|   |-- application/
+|   |   `-- .gitkeep
+|   |-- kaggle/
+|   |   |-- final-leaderboard/
+|   |   |   `-- .gitkeep
+|   |   `-- public-leaderboard/
+|   |       `-- .gitkeep
+|   |-- model-evaluation/
+|   |   `-- .gitkeep
+|   |-- phase-01/
+|   |   `-- .gitkeep
+|   `-- phase-02/
+|       |-- .gitkeep
+|       `-- phase-02-setup-verification.md
+|-- experiments/
+|   |-- configs/
+|   |   `-- .gitkeep
+|   |-- logs/
+|   |   `-- .gitkeep
+|   `-- results/
+|       `-- .gitkeep
+|-- frontend/
+|   |-- public/
+|   |   |-- file.svg
+|   |   |-- globe.svg
+|   |   |-- next.svg
+|   |   |-- vercel.svg
+|   |   `-- window.svg
+|   |-- src/
+|   |   `-- app/
+|   |       |-- favicon.ico
+|   |       |-- globals.css
+|   |       |-- layout.tsx
+|   |       `-- page.tsx
+|   |-- .env.example
+|   |-- .gitignore
+|   |-- eslint.config.mjs
+|   |-- next-env.d.ts
+|   |-- next.config.mjs
+|   |-- package-lock.json
+|   |-- package.json
+|   |-- postcss.config.mjs
+|   |-- README.md
+|   `-- tsconfig.json
+|-- models/
+|   |-- metadata/
+|   |   `-- .gitkeep
+|   `-- trained/
+|       `-- .gitkeep
+|-- notebooks/
+|   |-- 01_data_understanding.ipynb
+|   |-- 02_exploratory_data_analysis.ipynb
+|   |-- 03_data_preprocessing.ipynb
+|   |-- 04_baseline_model.ipynb
+|   |-- 05_model_comparison.ipynb
+|   `-- 06_final_model_evaluation.ipynb
+|-- scripts/
+|   |-- download_data.py
+|   |-- evaluate_model.py
+|   |-- generate_submission.py
+|   `-- train_model.py
+|-- src/
+|   |-- data/
+|   |   |-- __init__.py
+|   |   |-- load_data.py
+|   |   |-- preprocess.py
+|   |   `-- validate_data.py
+|   |-- features/
+|   |   |-- __init__.py
+|   |   `-- build_features.py
+|   |-- models/
+|   |   |-- __init__.py
+|   |   |-- evaluate.py
+|   |   |-- model_registry.py
+|   |   |-- predict.py
+|   |   `-- train.py
+|   |-- utils/
+|   |   |-- __init__.py
+|   |   |-- constants.py
+|   |   `-- logging_config.py
+|   |-- visualization/
+|   |   |-- __init__.py
+|   |   `-- visualize.py
+|   `-- __init__.py
+|-- submissions/
+|   |-- final/
+|   |   `-- .gitkeep
+|   |-- public/
+|   |   `-- .gitkeep
+|   `-- README.md
+|-- tests/
+|   |-- __init__.py
+|   |-- test_features.py
+|   |-- test_prediction.py
+|   `-- test_preprocessing.py
+|-- .env.example
+|-- .gitignore
+|-- project_structure.txt
+|-- README.md
+|-- requirements-lock.txt
+`-- requirements.txt

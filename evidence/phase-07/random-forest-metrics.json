@@ -1,0 +1,13 @@
+{
+  "model": "Random Forest",
+  "n_estimators": 200,
+  "max_depth": 16,
+  "min_samples_split": 10,
+  "min_samples_leaf": 5,
+  "class_weight": "balanced",
+  "roc_auc": 0.938559303078531,
+  "accuracy": 0.8604772965341349,
+  "precision": 0.6014768752429072,
+  "recall": 0.8855573357747768,
+  "f1_score": 0.716381983983706
+}
